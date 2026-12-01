@@ -2,7 +2,7 @@ import random
 
 def simular_canica(niveles=12):
     """
-    Simula la caída de una canica a través de una serie de niveles de obstáculos.
+    Simulacion de la caída de una canica a través de una serie de niveles de obstáculos.
     
     Parámetros:
     niveles (int): El número de niveles que la canica debe descender. Por defecto es 12.
@@ -52,3 +52,5 @@ if __name__ == "__main__":
     
     # Si quieres probar con otra cantidad de niveles, puedes descomentar la siguiente línea:
     # simular_canica(5)
+    # Entregable reto hecho G.J.S 
+    # Matrucula: 010812154
